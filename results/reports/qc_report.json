@@ -1,0 +1,58 @@
+{
+  "ad_samples": [
+    "SRR12850850",
+    "SRR12850851",
+    "SRR12850852"
+  ],
+  "control_samples": [
+    "SRR12850842",
+    "SRR12850853",
+    "SRR12850854"
+  ],
+  "gene_tpm_shape": [
+    62266,
+    6
+  ],
+  "profile_shape": [
+    62266,
+    2
+  ],
+  "duplicate_gene_ids": 0,
+  "expression_nan_cells": 0,
+  "log2_tpm_plus1_max_diff": 3.552713678800501e-15,
+  "profiles_max_diff": 0.0,
+  "activity_shape": [
+    12931,
+    2
+  ],
+  "activity_values": [
+    0,
+    1
+  ],
+  "activity_index_matches_humangem": true,
+  "scores_index_matches_humangem": true,
+  "AD_finite_reaction_scores": 7778,
+  "Control_finite_reaction_scores": 7778,
+  "xml_model_qc": [
+    {
+      "group": "AD",
+      "xml_reactions": 6651,
+      "activity_active": 6651,
+      "extra_reactions_in_xml": 0,
+      "missing_reactions_in_xml": 0,
+      "metabolites": 6148,
+      "genes": 2473
+    },
+    {
+      "group": "Control",
+      "xml_reactions": 6683,
+      "activity_active": 6683,
+      "extra_reactions_in_xml": 0,
+      "missing_reactions_in_xml": 0,
+      "metabolites": 6185,
+      "genes": 2486
+    }
+  ],
+  "status": "PASS",
+  "issues": []
+}

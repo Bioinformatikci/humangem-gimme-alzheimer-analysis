@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>3AD-3Control GIMME Summary</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 36px; color: #111827; }
+    h1 { margin-bottom: 6px; }
+    .note { color: #475569; max-width: 900px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(320px, 1fr)); gap: 22px; margin-top: 24px; }
+    .card { border: 1px solid #E5E7EB; border-radius: 8px; padding: 16px; }
+    img { max-width: 100%; }
+    table { border-collapse: collapse; margin-top: 18px; }
+    td, th { border-bottom: 1px solid #E5E7EB; padding: 8px 14px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Human-GEM GIMME Alzheimer Analysis Summary</h1>
+  <p class="note">Salmon transcript TPM values were mapped to gene TPM, transformed as log2(TPM+1), aggregated into AD and Control median profiles, and used to reconstruct context-specific GIMME models.</p>
+  <table>
+    <tr><th>Set</th><th>Count</th></tr>
+    <tr><td>Shared active</td><td>6341</td></tr>
+    <tr><td>AD-only active</td><td>310</td></tr>
+    <tr><td>Control-only active</td><td>342</td></tr>
+    <tr><td>Both inactive</td><td>5938</td></tr>
+  </table>
+  <div class="grid">
+    <div class="card"><img src="../figures/01_model_active_reactions.png"></div>
+    <div class="card"><img src="../figures/02_activity_partition_donut.png"></div>
+    <div class="card"><img src="../figures/03_ad_only_subsystems.png"></div>
+    <div class="card"><img src="../figures/04_control_only_subsystems.png"></div>
+    <div class="card"><img src="../figures/05_reaction_score_scatter.png"></div>
+  </div>
+</body>
+</html>

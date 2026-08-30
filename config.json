@@ -1,0 +1,12 @@
+{
+  "project_name": "Human-GEM GIMME Alzheimer Analysis",
+  "human_gem": "models/input/Human-GEM.xml",
+  "tx2gene": "data/raw/tx2gene.tsv",
+  "ad_quant_dir": "data/raw/quants_AD",
+  "control_quant_dir": "data/raw/quants_control",
+  "objective_reaction": "MAR06921",
+  "objective_name": "Complex I / NADH:ubiquinone oxidoreductase",
+  "objective_fraction": 0.9,
+  "activity_flux_cutoff": 0.0001,
+  "gurobi_time_limit_seconds": 600
+}

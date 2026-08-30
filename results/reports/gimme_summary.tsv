@@ -1,0 +1,3 @@
+group	solver	objective_reaction	objective_name	obj_frac	objective_max	required_objective	gimme_penalty_objective	flux_activity_cutoff	expression_threshold_p25_shifted	score_shift_offset	finite_raw_reaction_scores	penalized_low_reactions	active_reactions	inactive_reactions	model_reactions	model_metabolites	model_genes
+AD	gurobipy direct LP	MAR06921	Complex I / NADH:ubiquinone oxidoreductase	0.9	1000.0	900.0	0.0	0.0001	0.7717076314585029	1e-06	7778	1945	6651	6280	6651	6148	2473
+Control	gurobipy direct LP	MAR06921	Complex I / NADH:ubiquinone oxidoreductase	0.9	1000.0	900.0	0.0	0.0001	0.5915109597230666	1e-06	7778	1941	6683	6248	6683	6185	2486

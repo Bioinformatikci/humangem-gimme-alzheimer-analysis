@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-08-30 21:33:01",
+  "input": "Salmon quant.sf",
+  "transform": "transcript TPM -> gene TPM sum -> log2(TPM + 1)",
+  "profile_rule": "median within AD and Control groups",
+  "ad_samples": [
+    "SRR12850850",
+    "SRR12850851",
+    "SRR12850852"
+  ],
+  "control_samples": [
+    "SRR12850842",
+    "SRR12850853",
+    "SRR12850854"
+  ],
+  "gene_tpm_shape": [
+    62266,
+    6
+  ],
+  "profile_shape": [
+    62266,
+    2
+  ],
+  "min_transcript_match_ratio": 1.0
+}

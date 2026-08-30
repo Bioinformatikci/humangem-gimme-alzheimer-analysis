@@ -1,0 +1,6 @@
+pandas
+numpy
+scipy
+cobra==0.28.0
+gurobipy==10.0.3
+python-libsbml

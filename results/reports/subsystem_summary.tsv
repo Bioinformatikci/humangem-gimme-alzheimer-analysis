@@ -1,0 +1,223 @@
+set	subsystem	reaction_count
+ad_only_active_reactions	Transport reactions	116
+ad_only_active_reactions	Exchange/demand reactions	60
+ad_only_active_reactions	Carnitine shuttle (endoplasmic reticular)	60
+ad_only_active_reactions	Drug metabolism	20
+ad_only_active_reactions	Miscellaneous	6
+ad_only_active_reactions	Retinol metabolism	4
+ad_only_active_reactions	Peptide metabolism	3
+ad_only_active_reactions	Glycolysis / Gluconeogenesis	3
+ad_only_active_reactions	Isolated	3
+ad_only_active_reactions	Eicosanoid metabolism	2
+ad_only_active_reactions	Chondroitin / heparan sulfate biosynthesis	2
+ad_only_active_reactions	Phenylalanine, tyrosine and tryptophan biosynthesis	2
+ad_only_active_reactions	Fatty acid oxidation	2
+ad_only_active_reactions	Cysteine and methionine metabolism	2
+ad_only_active_reactions	Glycine, serine and threonine metabolism	2
+ad_only_active_reactions	Nucleotide metabolism	2
+ad_only_active_reactions	Alanine, aspartate and glutamate metabolism	2
+ad_only_active_reactions	Galactose metabolism	2
+ad_only_active_reactions	Pentose and glucuronate interconversions	2
+ad_only_active_reactions	Pantothenate and CoA metabolism	1
+ad_only_active_reactions	Thiamine metabolism	1
+ad_only_active_reactions	Arginine and proline metabolism	1
+ad_only_active_reactions	Pool reactions	1
+ad_only_active_reactions	Protein assembly	1
+ad_only_active_reactions	Steroid metabolism	1
+ad_only_active_reactions	Porphyrin metabolism	1
+ad_only_active_reactions	Pyrimidine metabolism	1
+ad_only_active_reactions	Butanoate metabolism	1
+ad_only_active_reactions	Fructose and mannose metabolism	1
+ad_only_active_reactions	Fatty acid biosynthesis	1
+ad_only_active_reactions	Starch and sucrose metabolism	1
+ad_only_active_reactions	Glycosphingolipid biosynthesis-lacto and neolacto series	1
+ad_only_active_reactions	Sphingolipid metabolism	1
+ad_only_active_reactions	Sulfur metabolism	1
+control_only_active_reactions	Transport reactions	129
+control_only_active_reactions	Exchange/demand reactions	42
+control_only_active_reactions	Fatty acid oxidation	19
+control_only_active_reactions	Folate metabolism	18
+control_only_active_reactions	Bile acid biosynthesis	12
+control_only_active_reactions	Acyl-CoA hydrolysis	10
+control_only_active_reactions	Drug metabolism	10
+control_only_active_reactions	N-glycan metabolism	9
+control_only_active_reactions	Sphingolipid metabolism	7
+control_only_active_reactions	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	4
+control_only_active_reactions	Glycosphingolipid biosynthesis-ganglio series	4
+control_only_active_reactions	Eicosanoid metabolism	4
+control_only_active_reactions	Starch and sucrose metabolism	4
+control_only_active_reactions	Keratan sulfate degradation	4
+control_only_active_reactions	Isolated	3
+control_only_active_reactions	Terpenoid backbone biosynthesis	3
+control_only_active_reactions	Vitamin E metabolism	3
+control_only_active_reactions	Purine metabolism	3
+control_only_active_reactions	Glycine, serine and threonine metabolism	3
+control_only_active_reactions	Porphyrin metabolism	3
+control_only_active_reactions	Cholesterol metabolism	3
+control_only_active_reactions	Glycerophospholipid metabolism	3
+control_only_active_reactions	Arginine and proline metabolism	3
+control_only_active_reactions	Cholesterol biosynthesis 1 (Bloch pathway)	3
+control_only_active_reactions	Steroid metabolism	3
+control_only_active_reactions	Beta oxidation of phytanic acid (peroxisomal)	2
+control_only_active_reactions	Cholesterol biosynthesis 3 (Kandustch-Russell pathway)	2
+control_only_active_reactions	Peptide metabolism	2
+control_only_active_reactions	Glycosphingolipid biosynthesis-globo series	2
+control_only_active_reactions	Phenylalanine, tyrosine and tryptophan biosynthesis	2
+control_only_active_reactions	Nucleotide metabolism	2
+control_only_active_reactions	Valine, leucine, and isoleucine metabolism	2
+control_only_active_reactions	Nicotinate and nicotinamide metabolism	2
+control_only_active_reactions	Pentose phosphate pathway	1
+control_only_active_reactions	Glycosphingolipid biosynthesis-lacto and neolacto series	1
+control_only_active_reactions	Tyrosine metabolism	1
+control_only_active_reactions	Pool reactions	1
+control_only_active_reactions	Ubiquinone synthesis	1
+control_only_active_reactions	Pentose and glucuronate interconversions	1
+control_only_active_reactions	Arachidonic acid metabolism	1
+control_only_active_reactions	Glucocorticoid biosynthesis	1
+control_only_active_reactions	Alanine, aspartate and glutamate metabolism	1
+control_only_active_reactions	Pyrimidine metabolism	1
+control_only_active_reactions	Pyruvate metabolism	1
+control_only_active_reactions	Inositol phosphate metabolism	1
+control_only_active_reactions	Phosphatidylinositol phosphate metabolism	1
+control_only_active_reactions	Beta oxidation of branched-chain fatty acids (mitochondrial)	1
+control_only_active_reactions	Aminoacyl-tRNA biosynthesis	1
+control_only_active_reactions	Miscellaneous	1
+control_only_active_reactions	Protein assembly	1
+shared_active_reactions	Transport reactions	1703
+shared_active_reactions	Fatty acid oxidation	317
+shared_active_reactions	Exchange/demand reactions	267
+shared_active_reactions	Formation and hydrolysis of cholesterol esters	177
+shared_active_reactions	Drug metabolism	119
+shared_active_reactions	Leukotriene metabolism	115
+shared_active_reactions	Nucleotide metabolism	109
+shared_active_reactions	Carnitine shuttle (mitochondrial)	109
+shared_active_reactions	Arachidonic acid metabolism	95
+shared_active_reactions	Isolated	92
+shared_active_reactions	Bile acid biosynthesis	91
+shared_active_reactions	Sphingolipid metabolism	91
+shared_active_reactions	Xenobiotics metabolism	87
+shared_active_reactions	Purine metabolism	79
+shared_active_reactions	Inositol phosphate metabolism	78
+shared_active_reactions	Glycerophospholipid metabolism	77
+shared_active_reactions	Glycerolipid metabolism	76
+shared_active_reactions	Carnitine shuttle (endoplasmic reticular)	71
+shared_active_reactions	Phenylalanine, tyrosine and tryptophan biosynthesis	70
+shared_active_reactions	Keratan sulfate degradation	70
+shared_active_reactions	Fatty acid activation (cytosolic)	59
+shared_active_reactions	Keratan sulfate biosynthesis	59
+shared_active_reactions	Fatty acid biosynthesis	59
+shared_active_reactions	N-glycan metabolism	59
+shared_active_reactions	Pyrimidine metabolism	58
+shared_active_reactions	Beta oxidation of even-chain fatty acids (mitochondrial)	57
+shared_active_reactions	Arginine and proline metabolism	56
+shared_active_reactions	Fatty acid activation (endoplasmic reticular)	55
+shared_active_reactions	Carnitine shuttle (cytosolic)	55
+shared_active_reactions	Omega-3 fatty acid metabolism	54
+shared_active_reactions	Fatty acid metabolism	50
+shared_active_reactions	Cholesterol metabolism	49
+shared_active_reactions	Estrogen metabolism	48
+shared_active_reactions	Folate metabolism	45
+shared_active_reactions	Omega-6 fatty acid metabolism	43
+shared_active_reactions	Retinol metabolism	42
+shared_active_reactions	Valine, leucine, and isoleucine metabolism	38
+shared_active_reactions	Chondroitin / heparan sulfate biosynthesis	38
+shared_active_reactions	Glycosphingolipid biosynthesis-lacto and neolacto series	37
+shared_active_reactions	Beta oxidation of odd-chain fatty acids (mitochondrial)	36
+shared_active_reactions	Eicosanoid metabolism	35
+shared_active_reactions	Chondroitin sulfate degradation	34
+shared_active_reactions	Miscellaneous	34
+shared_active_reactions	Acyl-CoA hydrolysis	33
+shared_active_reactions	Lysine metabolism	33
+shared_active_reactions	Fatty acid biosynthesis (unsaturated)	32
+shared_active_reactions	Alanine, aspartate and glutamate metabolism	32
+shared_active_reactions	Fatty acid biosynthesis (even-chain)	32
+shared_active_reactions	Glycolysis / Gluconeogenesis	32
+shared_active_reactions	Blood group biosynthesis	31
+shared_active_reactions	Glycine, serine and threonine metabolism	30
+shared_active_reactions	Glycosphingolipid biosynthesis-ganglio series	30
+shared_active_reactions	Cysteine and methionine metabolism	30
+shared_active_reactions	Prostaglandin biosynthesis	30
+shared_active_reactions	Fatty acid biosynthesis (odd-chain)	29
+shared_active_reactions	Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism	29
+shared_active_reactions	Starch and sucrose metabolism	28
+shared_active_reactions	Bile acid recycling	27
+shared_active_reactions	Pyruvate metabolism	27
+shared_active_reactions	Tyrosine metabolism	27
+shared_active_reactions	Nicotinate and nicotinamide metabolism	25
+shared_active_reactions	Heparan sulfate degradation	25
+shared_active_reactions	Steroid metabolism	24
+shared_active_reactions	Cholesterol biosynthesis 1 (Bloch pathway)	24
+shared_active_reactions	Amino sugar and nucleotide sugar metabolism	24
+shared_active_reactions	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis	24
+shared_active_reactions	Glycosphingolipid metabolism	22
+shared_active_reactions	Beta oxidation of poly-unsaturated fatty acids (mitochondrial)	22
+shared_active_reactions	Beta oxidation of unsaturated fatty acids (n-9) (mitochondrial)	21
+shared_active_reactions	Acylglycerides metabolism	21
+shared_active_reactions	Fructose and mannose metabolism	20
+shared_active_reactions	Aminoacyl-tRNA biosynthesis	20
+shared_active_reactions	Fatty acid elongation (even-chain)	20
+shared_active_reactions	Beta oxidation of di-unsaturated fatty acids (n-6) (mitochondrial)	18
+shared_active_reactions	Porphyrin metabolism	18
+shared_active_reactions	Androgen metabolism	17
+shared_active_reactions	Glutathione metabolism	17
+shared_active_reactions	Beta oxidation of unsaturated fatty acids (n-7) (mitochondrial)	17
+shared_active_reactions	Pantothenate and CoA metabolism	17
+shared_active_reactions	Pentose phosphate pathway	17
+shared_active_reactions	Vitamin E metabolism	17
+shared_active_reactions	Vitamin D metabolism	15
+shared_active_reactions	Ether lipid metabolism	15
+shared_active_reactions	Galactose metabolism	15
+shared_active_reactions	Protein degradation	15
+shared_active_reactions	Cholesterol biosynthesis 3 (Kandustch-Russell pathway)	14
+shared_active_reactions	Histidine metabolism	14
+shared_active_reactions	Propanoate metabolism	14
+shared_active_reactions	Phosphatidylinositol phosphate metabolism	14
+shared_active_reactions	Biopterin metabolism	14
+shared_active_reactions	Tryptophan metabolism	13
+shared_active_reactions	Beta oxidation of branched-chain fatty acids (mitochondrial)	12
+shared_active_reactions	Beta oxidation of even-chain fatty acids (peroxisomal)	12
+shared_active_reactions	Beta-alanine metabolism	12
+shared_active_reactions	Fatty acid elongation (odd-chain)	12
+shared_active_reactions	Fatty acid desaturation (even-chain)	12
+shared_active_reactions	Terpenoid backbone biosynthesis	10
+shared_active_reactions	Metabolism of other amino acids	10
+shared_active_reactions	Vitamin B6 metabolism	10
+shared_active_reactions	Peptide metabolism	9
+shared_active_reactions	Linoleate metabolism	9
+shared_active_reactions	Beta oxidation of unsaturated fatty acids (n-9) (peroxisomal)	9
+shared_active_reactions	ROS detoxification	9
+shared_active_reactions	Butanoate metabolism	8
+shared_active_reactions	Pool reactions	8
+shared_active_reactions	Biotin metabolism	8
+shared_active_reactions	Pentose and glucuronate interconversions	7
+shared_active_reactions	Oxidative phosphorylation	7
+shared_active_reactions	Serotonin and melatonin biosynthesis	7
+shared_active_reactions	Protein assembly	6
+shared_active_reactions	Carnitine shuttle (peroxisomal)	6
+shared_active_reactions	Beta oxidation of phytanic acid (peroxisomal)	6
+shared_active_reactions	Sulfur metabolism	6
+shared_active_reactions	Glycosphingolipid biosynthesis-globo series	6
+shared_active_reactions	Thiamine metabolism	6
+shared_active_reactions	C5-branched dibasic acid metabolism	5
+shared_active_reactions	Ascorbate and aldarate metabolism	5
+shared_active_reactions	O-glycan metabolism	5
+shared_active_reactions	Ubiquinone and other terpenoid-quinone biosynthesis	4
+shared_active_reactions	Cholesterol biosynthesis 2	4
+shared_active_reactions	Beta oxidation of di-unsaturated fatty acids (n-6) (peroxisomal)	4
+shared_active_reactions	Riboflavin metabolism	3
+shared_active_reactions	octane oxidation	2
+shared_active_reactions	Insect hormone biosynthesis	2
+shared_active_reactions	Vitamin B12 metabolism	2
+shared_active_reactions	Protein modification	2
+shared_active_reactions	Dietary fiber binding	2
+shared_active_reactions	Ubiquinone synthesis	2
+shared_active_reactions	Beta oxidation of unsaturated fatty acids (n-7) (peroxisomal)	2
+shared_active_reactions	Phenylalanine metabolism	2
+shared_active_reactions	Lipoic acid metabolism	2
+shared_active_reactions	Fatty acid desaturation (odd-chain)	2
+shared_active_reactions	Glucocorticoid biosynthesis	1
+shared_active_reactions	Vitamin A metabolism	1
+shared_active_reactions	Glyoxylate and dicarboxylate metabolism	1
+shared_active_reactions	Vitamin B2 metabolism	1
+shared_active_reactions	Heme degradation	1
+shared_active_reactions	Vitamin C metabolism	1

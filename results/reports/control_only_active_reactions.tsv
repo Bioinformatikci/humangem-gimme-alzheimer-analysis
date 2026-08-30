@@ -1,0 +1,343 @@
+reaction_id	reaction_name	subsystem
+MAR00069	Alpha-Methylacyl Coenzyme A Racemase (Reductase)	Bile acid biosynthesis
+MAR00070	Alpha-Methylacyl Coenzyme A Racemase (Reductase)	Bile acid biosynthesis
+MAR00071	Alpha-Methylacyl Coenzyme A Racemase	Bile acid biosynthesis
+MAR00077	Fatty Acid Intracellular Transport	Transport reactions
+MAR00087	B-Alanine Secretion via Secretory Vesicle (ATP Driven)	Transport reactions
+MAR00104	C161 Transport into the Mitochondria	Fatty acid oxidation
+MAR00109	Transport of Octadecenoyl Coenzyme A into Mitochondrial Matrix	Fatty acid oxidation
+MAR00113	C-3 Sterol Dehydrogenase (4-Methylzymosterol)	Cholesterol metabolism
+MAR00114	C-3 Sterol Dehydrogenase (4-Methylzymosterol)	Cholesterol metabolism
+MAR00117	C-4 Methyl Sterol Oxidase	Cholesterol metabolism
+MAR00131	Methyltransferase Coq3	Ubiquinone synthesis
+MAR00182		Transport reactions
+MAR00280	Nonadecanoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00284	Eicosanoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00290	(13Z)-eicosenoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00294	(11Z)-eicosenoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00298	9-eicosenoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00302	(8Z,11Z)-eicosadienoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00306	(5Z,8Z,11Z)-eicosatrienoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00358	(8Z,11Z,14Z,17Z)-eicosatetraenoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00362	(5Z,8Z,11Z,14Z,17Z)-eicosapentaenoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00430	(11Z,14Z)-eicosadienoyl-CoA hydrolase	Acyl-CoA hydrolysis
+MAR00455	Carnitine Transferase	Fatty acid oxidation
+MAR00461		Transport reactions
+MAR00635	sn-Glycero-3-phosphocholine glycerophosphohydrolase	Glycerophospholipid metabolism
+MAR00646	sn-Glycero-3-phosphoethanolamine glycerophosphohydrolase	Glycerophospholipid metabolism
+MAR00803		Glycosphingolipid biosynthesis-globo series
+MAR00811		Glycosphingolipid biosynthesis-globo series
+MAR00816		Glycosphingolipid biosynthesis-ganglio series
+MAR00829		Glycosphingolipid biosynthesis-ganglio series
+MAR00843		Glycosphingolipid biosynthesis-ganglio series
+MAR00857		Glycosphingolipid biosynthesis-ganglio series
+MAR00860		Glycosphingolipid biosynthesis-lacto and neolacto series
+MAR01314	GABA Secretion via Secretory Vesicle (ATP Driven)	Transport reactions
+MAR01380	Glycogen Debranching Enzyme	Starch and sucrose metabolism
+MAR01396	Secretion of Glycine  via Secretory Vesicle (ATP Driven)	Transport reactions
+MAR01439	Carnitine Transferase	Fatty acid oxidation
+MAR01481	Transport into the Mitochondria (Carnitine)	Fatty acid oxidation
+MAR01489	Carnitine Transferase	Fatty acid oxidation
+MAR01495		Cholesterol biosynthesis 1 (Bloch pathway)
+MAR01496		Cholesterol biosynthesis 1 (Bloch pathway)
+MAR01505		Cholesterol biosynthesis 1 (Bloch pathway)
+MAR01511	M4A Transamidase, Endoplasmic Reticulum	Phosphatidylinositol phosphate metabolism
+MAR01524	N-Acetylgalactosaminidase, Alpha-	Keratan sulfate degradation
+MAR01546		Cholesterol biosynthesis 3 (Kandustch-Russell pathway)
+MAR01551		Cholesterol biosynthesis 3 (Kandustch-Russell pathway)
+MAR01556	Carnitine Transferase	Fatty acid oxidation
+MAR01574	Oxysterol 7Alpha-Hydroxylase	Bile acid biosynthesis
+MAR01597	Peptide (Lysine) Nuclear Transport via Diffusion	Transport reactions
+MAR01621	Phosphate Transport, Endoplasmic Reticulum	Transport reactions
+MAR01632	3alpha,7alpha,12alpha-trihydroxy-5beta-cholestan-26-oyl-CoA 25-epimerase	Bile acid biosynthesis
+MAR01703	3alpha,7alpha-dihydroxy-5beta-cholestanoyl-CoA 25-epimerase	Bile acid biosynthesis
+MAR01736	Carnitine Transferase	Fatty acid oxidation
+MAR01757	Carnitine Transferase	Fatty acid oxidation
+MAR01760		Bile acid biosynthesis
+MAR01761		Bile acid biosynthesis
+MAR01765	cholest-5-ene-3beta,26-diol,[NADPH---hemoprotein reductase]:oxygen oxidoreductase (7alpha-hydroxylating)	Bile acid biosynthesis
+MAR01773	Carnitine Transferase	Fatty acid oxidation
+MAR01777	cholest-5-ene-3beta,25-diol,[NADPH---hemoprotein reductase]:oxygen oxidoreductase (7alpha-hydroxylating)	Bile acid biosynthesis
+MAR01818	UDPglucose:Dolichyl-Phosphate Beta-D-Glucosyltransferase (Liver)	N-glycan metabolism
+MAR01915		Transport reactions
+MAR01943	pregnenolone,NADPH:oxygen oxidoreductase (7alpha-hydroxylating)	Steroid metabolism
+MAR01996	Cortisol:NADP+ 11-oxidoreductase	Glucocorticoid biosynthesis
+MAR02023	L-Arginine, NADPH:Oxygen Oxidoreductase (Nitric-Oxide-Forming)	Arginine and proline metabolism
+MAR02121	Palmitoyl Coenzyme A:L-Carnitine O-Palmitoyltransferase	Fatty acid oxidation
+MAR02122	Palmitoyl Coenzyme A:L-Carnitine O-Palmitoyltransferase	Fatty acid oxidation
+MAR02123	Palmitoyl Coenzyme A:L-Carnitine O-Palmitoyltransferase	Fatty acid oxidation
+MAR02146	(S)-Methylmalonyl Coenzyme A Hydrolase	Valine, leucine, and isoleucine metabolism
+MAR02223	Transport Reaction	Transport reactions
+MAR02224	Transport Reaction	Transport reactions
+MAR02273	Vesicular Transport	Transport reactions
+MAR02278	Facilitated Diffusion	Transport reactions
+MAR02280	Facilitated Diffusion	Transport reactions
+MAR02316	Vesicular Transport	Transport reactions
+MAR02318	Vesicular Transport	Transport reactions
+MAR02320	Vesicular Transport	Transport reactions
+MAR02333	Vesicular Transport	Transport reactions
+MAR02335	Vesicular Transport	Transport reactions
+MAR02379	Postulated Transport Reaction	Transport reactions
+MAR02429	Utilized Transport	Transport reactions
+MAR02431	Utilized Transport	Transport reactions
+MAR02432	Utilized Transport	Transport reactions
+MAR02471	Utilized Transport	Transport reactions
+MAR02473	Utilized Transport	Transport reactions
+MAR02474	Utilized Transport	Transport reactions
+MAR02476	Utilized Transport	Transport reactions
+MAR02477	Utilized Transport	Transport reactions
+MAR03213	Methylmalonyl-CoA epimerase	Valine, leucine, and isoleucine metabolism
+MAR03491		Beta oxidation of phytanic acid (peroxisomal)
+MAR03511		Beta oxidation of phytanic acid (peroxisomal)
+MAR03526		Beta oxidation of branched-chain fatty acids (mitochondrial)
+MAR03599		Tyrosine metabolism
+MAR03810	Palmitoyl Coenzyme A Hydrolase	Eicosanoid metabolism
+MAR03814	Palmitoyl Coenzyme A Hydrolase	Eicosanoid metabolism
+MAR03844	Palmitoyl Coenzyme A Hydrolase	Eicosanoid metabolism
+MAR03909	Leukotriene-B4 20-Monooxygenase	Arachidonic acid metabolism
+MAR03951		Transport reactions
+MAR03981	Palmitoyl Coenzyme A Hydrolase	Eicosanoid metabolism
+MAR03993	N-(omega)-Hydroxyarginine,NADPH:oxygen oxidoreductase (nitric-oxide-forming)	Arginine and proline metabolism
+MAR04026	ATP:CMP phosphotransferase	Nucleotide metabolism
+MAR04098	Exchange of dTDP	Exchange/demand reactions
+MAR04103	GTP:oxaloacetate carboxy-lyase (adding GTP	Pyruvate metabolism
+MAR04173	Exchange of ursodeoxycholate	Exchange/demand reactions
+MAR04190	L-arginine,NADPH:oxygen oxidoreductase (N-(omega)-hydroxyarginine-forming)	Arginine and proline metabolism
+MAR04255	Deamino-NAD+ nucleotidohydrolase	Nicotinate and nicotinamide metabolism
+MAR04263		Nicotinate and nicotinamide metabolism
+MAR04284	L-threonine acetaldehyde-lyase (glycine-forming)	Glycine, serine and threonine metabolism
+MAR04348	L-threonine ammonia-lyase (2-oxobutanoate-forming)	Glycine, serine and threonine metabolism
+MAR04406	5-phosphoribosylamine:diphosphate phospho-alpha-D-ribosyltransferase (glutamate-amidating)	Purine metabolism
+MAR04476	ATP:D-gluconate 6-phosphotransferase	Pentose phosphate pathway
+MAR04535		Transport reactions
+MAR04644	5,10-Methylenetetrahydrofolate:dUMP C-methyltransferase	Pyrimidine metabolism
+MAR04820	Exchange of 3-Hydroxydodecanoylcarnitine	Exchange/demand reactions
+MAR04821	Exchange of 3-Hydroxydecanoylcarnitine	Exchange/demand reactions
+MAR04859	Exchange of Decanoyl Carnitine	Exchange/demand reactions
+MAR04887		Transport reactions
+MAR04889	Exchange of O-butanoylcarnitine	Exchange/demand reactions
+MAR04947		Transport reactions
+MAR05128		Miscellaneous
+MAR05145	L-Phenylalanine:tRNA(Ala) ligase (AMP-forming)	Aminoacyl-tRNA biosynthesis
+MAR05158		Protein assembly
+MAR05393	tetrahydropteroyl-poly-gamma-glutamate gamma-glutamylhydrolase	Glycine, serine and threonine metabolism
+MAR05397		Starch and sucrose metabolism
+MAR05399		Starch and sucrose metabolism
+MAR05400		Starch and sucrose metabolism
+MAR05735		Transport reactions
+MAR05993		Transport reactions
+MAR06012		Transport reactions
+MAR06035		Transport reactions
+MAR06044		Transport reactions
+MAR06218		Transport reactions
+MAR06223		Transport reactions
+MAR06251		Transport reactions
+MAR06456		Vitamin E metabolism
+MAR06459		Vitamin E metabolism
+MAR06460		Vitamin E metabolism
+MAR06564	D-myo-Inositol 1,3,4,5-tetrakisphosphate 3-phosphohydrolase	Inositol phosphate metabolism
+MAR06600	Transport of 11-Octadecenoyl Carnitine into the Mitochondrial Matrix	Fatty acid oxidation
+MAR06610		Purine metabolism
+MAR06611	urate:oxygen oxidoreductase	Purine metabolism
+MAR06698	Transport of Octadecenoyl Coenzyme A into Mitochondrial Matrix	Fatty acid oxidation
+MAR06876		Phenylalanine, tyrosine and tryptophan biosynthesis
+MAR06877		Phenylalanine, tyrosine and tryptophan biosynthesis
+MAR06901	(2E,6E)-farnesyl-diphosphate:isopentenyl-diphosphate farnesyltranstransferase (adding 7 isopentenyl units)	Terpenoid backbone biosynthesis
+MAR06905		Terpenoid backbone biosynthesis
+MAR06910		Terpenoid backbone biosynthesis
+MAR07196		Transport reactions
+MAR07263	CTP:dolichol O-phosphotransferase	N-glycan metabolism
+MAR07267	GDPmannose:glycolipid 1,3-alpha-D-mannosyltransferase	N-glycan metabolism
+MAR07268	GDP-D-mannose:D-Man-alpha-(1->3)-D-Man-beta-(1->4)-D-GlcNAc-beta-(1->4)-D-GlcNAc-diphosphodolichol alpha-6-mannosyltransferase	N-glycan metabolism
+MAR07278	UDPglucose:dolichyl-phosphate beta-D-glucosyltransferase	N-glycan metabolism
+MAR07325		N-glycan metabolism
+MAR07329		N-glycan metabolism
+MAR07373		Keratan sulfate degradation
+MAR07375		Keratan sulfate degradation
+MAR07469		Keratan sulfate degradation
+MAR07570		Transport reactions
+MAR07580		N-glycan metabolism
+MAR07582		N-glycan metabolism
+MAR07642	alanine racemase	Alanine, aspartate and glutamate metabolism
+MAR07693		Transport reactions
+MAR07736		Transport reactions
+MAR07737		Transport reactions
+MAR07738		Transport reactions
+MAR07772		Transport reactions
+MAR07776		Transport reactions
+MAR07875	ATP:UMP phosphotransferase	Nucleotide metabolism
+MAR07916		Folate metabolism
+MAR07919		Folate metabolism
+MAR07920		Folate metabolism
+MAR07921		Folate metabolism
+MAR07922		Folate metabolism
+MAR07925		Folate metabolism
+MAR07942	Cortisol:NADP+ 11-oxidoreductase	Steroid metabolism
+MAR07955	testosterone:NAD+ 17-oxidoreductase	Steroid metabolism
+MAR08024		Transport reactions
+MAR08099		Transport reactions
+MAR08129		Folate metabolism
+MAR08130		Folate metabolism
+MAR08132	tetrahydropteroyl-poly-gamma-glutamate gamma-glutamylhydrolase	Folate metabolism
+MAR08133	tetrahydropteroyl-poly-gamma-glutamate gamma-glutamylhydrolase	Folate metabolism
+MAR08135		Folate metabolism
+MAR08136		Folate metabolism
+MAR08137		Folate metabolism
+MAR08138		Folate metabolism
+MAR08139		Folate metabolism
+MAR08140		Folate metabolism
+MAR08141		Folate metabolism
+MAR08142		Folate metabolism
+MAR08166		Sphingolipid metabolism
+MAR08185		Sphingolipid metabolism
+MAR08186		Sphingolipid metabolism
+MAR08187		Sphingolipid metabolism
+MAR08201		Sphingolipid metabolism
+MAR08217	Digalactosylceramide galactohydrolase	Sphingolipid metabolism
+MAR08402		Glycosylphosphatidylinositol (GPI)-anchor biosynthesis
+MAR08404		Glycosylphosphatidylinositol (GPI)-anchor biosynthesis
+MAR08406		Glycosylphosphatidylinositol (GPI)-anchor biosynthesis
+MAR08407		Glycosylphosphatidylinositol (GPI)-anchor biosynthesis
+MAR08528		Transport reactions
+MAR08629		Transport reactions
+MAR08727		Pentose and glucuronate interconversions
+MAR08887		Transport reactions
+MAR08908		Transport reactions
+MAR08976	K Transport	Transport reactions
+MAR09003	Transport of 4-Methyl-2-Oxopentanoate	Transport reactions
+MAR09013	Exchange of 4-methyl-2-oxopentanoate	Exchange/demand reactions
+MAR09070	Exchange of aspartate	Exchange/demand reactions
+MAR09074	Exchange of sulfate	Exchange/demand reactions
+MAR09083	Exchange of choline	Exchange/demand reactions
+MAR09088	Exchange of sulfite	Exchange/demand reactions
+MAR09122	Exchange of hyaluronate	Exchange/demand reactions
+MAR09163	Exchange of leukotriene F4	Exchange/demand reactions
+MAR09197		Transport reactions
+MAR09219	Exchange of L-dopa	Exchange/demand reactions
+MAR09268	Exchange of 20alpha-hydroxy-4-pregnen-3-one	Exchange/demand reactions
+MAR09285	Exchange of cholesterol	Exchange/demand reactions
+MAR09300	Exchange of deoxyguanosine	Exchange/demand reactions
+MAR09318	Exchange of formate	Exchange/demand reactions
+MAR09341	Exchange of betaine	Exchange/demand reactions
+MAR09367	Exchange of LTD4	Exchange/demand reactions
+MAR09371	Exchange of maltotriose	Exchange/demand reactions
+MAR09440	Exchange of UTP	Exchange/demand reactions
+MAR09520	S-Adenosyl-L-methionine:tRNA guanine N7-methyltransferase	Isolated
+MAR09543	L-Glutaminyl-peptide gamma-gluramyltransferase (cyclizing)	Isolated
+MAR09737		Transport reactions
+MAR09738		Transport reactions
+MAR09739		Transport reactions
+MAR09740		Transport reactions
+MAR09741		Transport reactions
+MAR09742		Transport reactions
+MAR09743		Transport reactions
+MAR09744		Transport reactions
+MAR09745		Transport reactions
+MAR09746		Transport reactions
+MAR09747		Transport reactions
+MAR09748		Transport reactions
+MAR09749		Transport reactions
+MAR09750		Transport reactions
+MAR09751		Transport reactions
+MAR09752		Transport reactions
+MAR09753		Transport reactions
+MAR09754		Transport reactions
+MAR09755		Transport reactions
+MAR09756		Transport reactions
+MAR09757		Transport reactions
+MAR09758		Transport reactions
+MAR09759		Transport reactions
+MAR09760		Transport reactions
+MAR09761		Transport reactions
+MAR09763		Transport reactions
+MAR09764		Transport reactions
+MAR09765		Transport reactions
+MAR09766		Transport reactions
+MAR09767		Transport reactions
+MAR09768		Transport reactions
+MAR09769		Transport reactions
+MAR09771		Transport reactions
+MAR09772		Transport reactions
+MAR09773		Transport reactions
+MAR09774		Transport reactions
+MAR09776		Transport reactions
+MAR09777		Transport reactions
+MAR09778		Transport reactions
+MAR09781		Transport reactions
+MAR09782		Transport reactions
+MAR09783		Transport reactions
+MAR09784		Transport reactions
+MAR09785		Transport reactions
+MAR09787		Transport reactions
+MAR09790		Transport reactions
+MAR09791		Transport reactions
+MAR09792		Transport reactions
+MAR09794		Transport reactions
+MAR09795		Transport reactions
+MAR09796		Transport reactions
+MAR09798	Formation of Alanylalanine	Isolated
+MAR09930	Transport of Hippurate (Benzoylglycine), Extracellular	Transport reactions
+MAR09951	Glycerophosphocholine Phosphodiesterase	Glycerophospholipid metabolism
+MAR09984	Transport of 5, 6-Dihydrouracil, Diffusion	Transport reactions
+MAR10003	Transport of Allantoin	Transport reactions
+MAR10026	Exchange of chenodiol	Exchange/demand reactions
+MAR10037	cholesterol-ester pool formation and breakdown	Pool reactions
+MAR10170	Transport of 5, 12, 20-Trihete, Active Transport	Transport reactions
+MAR10231	Exchange of 5,12,20-TriHETE	Exchange/demand reactions
+MAR10265	Exchange of N-(omega)-hydroxyarginine	Exchange/demand reactions
+MAR10391	Transport of N- (Omega)-Hydroxyarginine, Diffusion	Transport reactions
+MAR10431	Exchange of allantoin	Exchange/demand reactions
+MAR10448	Formation of 7-Ketolithocholate	Bile acid biosynthesis
+MAR10449	Formation of Ursodeoxycholate	Bile acid biosynthesis
+MAR10474	Exchange of hippurate	Exchange/demand reactions
+MAR10483	Transport of Retinal	Transport reactions
+MAR10492	Exchange of retinal	Exchange/demand reactions
+MAR10493	Exchange of maltotetraose	Exchange/demand reactions
+MAR10503	Exchange of Arginyl-Alanyl-Alanine	Exchange/demand reactions
+MAR10529	Exchange of Asparaginyl-Tyrosyl-Glycine	Exchange/demand reactions
+MAR10987	Hydrolysis of ArgAlaAla	Peptide metabolism
+MAR11013	Hydrolysis of AsnTyrGly	Peptide metabolism
+MAR11238	Transport of 3-Hydroxydodecanoylcarnitine	Transport reactions
+MAR11239	Transport of 3-Hydroxydecanoylcarnitine	Transport reactions
+MAR11252	Transport of Decanoyl Carnitine	Transport reactions
+MAR11257	Transport of Butyryl Carnitine	Transport reactions
+MAR11294	Hydrolysis of Fatty Acyl Coenzyme A (14:1)	Fatty acid oxidation
+MAR11353	Exchange of O-methylhippurate	Exchange/demand reactions
+MAR11364	Transport of O-Methylhippurate, Extracellular	Transport reactions
+MAR11391	Exchange of 2-oxobutyrate	Exchange/demand reactions
+MAR11393	Exchange of D-gluconic acid	Exchange/demand reactions
+MAR11480	Transport of 2-Hydroxy-Isovalerate	Transport reactions
+MAR11481	Exchange of 2-Hydroxy-Isovalerate	Exchange/demand reactions
+MAR11551	Formation of Ethylmalonyl Coa	Fatty acid oxidation
+MAR11558	Formation of Methyl-Succinyl Coa	Fatty acid oxidation
+MAR11559	Formation of Methyl-Succinate	Fatty acid oxidation
+MAR11560	Transport of Methyl-Succinate	Transport reactions
+MAR11561	Exchange of Methyl-Succinate	Exchange/demand reactions
+MAR11785	Transport by Monocarboxylate Transporter-2 into Extracellular Space	Transport reactions
+MAR11905	Peroxynitrite Diffusion, Cytosol	Transport reactions
+MAR11906	Exchange of peroxynitrite	Exchange/demand reactions
+MAR11931	Assumed Passive Diffusion into Extracellular Space	Transport reactions
+MAR11932	Exchange of porphobilinogen	Exchange/demand reactions
+MAR11943	Assumed Passive Diffusion into Extracellular Space	Transport reactions
+MAR12016	Transport of 5-S-Cysteinyldopa	Transport reactions
+MAR12053	Alpha-Galactosidase, Lysosomal	Sphingolipid metabolism
+MAR12093	Fatty Acid Intracellular Transport, Mitochondrial	Transport reactions
+MAR12094	Fatty Acid Intracellular Transport, Mitochondrial	Transport reactions
+MAR12095	Fatty Acid Intracellular Transport, Mitochondrial	Transport reactions
+MAR12131	Exchange of 5-S-cysteinyldopa	Exchange/demand reactions
+MAR12429	6-epi-pravastatin exit into portal blood	Drug metabolism
+MAR12531	oxidation of methyl-hydroxy-gliclazide to carboxy-gliclazide in hepatocytes	Drug metabolism
+MAR12532	excretion of carboxy-gliclazide into hepatic vein	Drug metabolism
+MAR12652	Exchange of carboxy-gliclazide	Exchange/demand reactions
+MAR12687	Exchange of Methyl-hydroxy-gliclazide	Exchange/demand reactions
+MAR12741	chiral conversion of R to S form of iburpofen in hepatocytes	Drug metabolism
+MAR12751	uptake of ibuprofen-S into hepatocytes	Drug metabolism
+MAR12752	passive diffusion of ibuprofen_S	Drug metabolism
+MAR12791	excretion of Methyl-hydroxy-gliclazide into hepatic vein	Drug metabolism
+MAR12866	efflux of Torasemide into hepatic vein	Drug metabolism
+MAR12938	CRGLZitr	Drug metabolism
+MAR13017	MHGLZitr	Drug metabolism
+MAR13052	Exchange of 7-palmitoleic acid	Exchange/demand reactions
+MAR20090	MAR20090	Porphyrin metabolism
+MAR20091	MAR20091	Porphyrin metabolism
+MAR20092	MAR20092	Porphyrin metabolism

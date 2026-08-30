@@ -1,0 +1,13 @@
+name: humangem-gimme-alzheimer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - python-libsbml
+  - pip:
+      - cobra==0.28.0
+      - gurobipy==10.0.3

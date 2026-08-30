@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-08-30 21:27:32",
+  "method": "GIMME formulated as LP and solved with gurobipy",
+  "input_expression": "3 AD + 3 Control Salmon quant.sf -> gene TPM -> log2(TPM+1) -> group median",
+  "objective_reaction": "MAR06921",
+  "objective_name": "Complex I / NADH:ubiquinone oxidoreductase",
+  "obj_frac": 0.9,
+  "ad_active_reactions": 6651,
+  "control_active_reactions": 6683,
+  "shared_active_reactions": 6341,
+  "ad_only_active_reactions": 310,
+  "control_only_active_reactions": 342,
+  "both_inactive_reactions": 5938
+}

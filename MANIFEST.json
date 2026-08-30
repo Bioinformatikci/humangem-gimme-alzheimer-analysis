@@ -1,0 +1,242 @@
+{
+  "repository": "humangem-gimme-alzheimer-analysis",
+  "description": "Repository-internal manifest of curated code, inputs, precomputed models, tables, reports, and figures.",
+  "generated_at": "2026-08-30 22:12:38",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 36,
+      "sha256": "f1bb8745e827993437963d477a5ee256ca6a098946da514125ce8c0373fc0b51"
+    },
+    {
+      "path": "config.json",
+      "bytes": 432,
+      "sha256": "19e103f0d9e39bf07f67d71afe7cf63ec9a40bb2aac3b223d56876be1011667b"
+    },
+    {
+      "path": "data/processed/ad_control_expression_profiles_median.tsv",
+      "bytes": 2598482,
+      "sha256": "9880db54ce70fdaeb803d931378718bda3ad23f2ec5a8d660f6bc8a09cea9cfd"
+    },
+    {
+      "path": "data/processed/gene_log2_tpm_plus1_matrix.tsv",
+      "bytes": 5707228,
+      "sha256": "dd86a62c3551f615dab9b47ec1a78d402f4b4f76e63c1dab96540fbfdce2077a"
+    },
+    {
+      "path": "data/processed/gene_tpm_matrix.tsv",
+      "bytes": 3783564,
+      "sha256": "8d5b5e212c4ee3b311c7a9833197e5e36e4bd5357646d8c641f566de00fe0bd4"
+    },
+    {
+      "path": "data/processed/sample_groups.tsv",
+      "bytes": 125,
+      "sha256": "eb58fb8085dcb4bf50932f2243c4ee06a5d2998b8fe538453f4b5b562d0e801a"
+    },
+    {
+      "path": "data/raw/quants_AD/SRR12850850_quant/quant.sf",
+      "bytes": 11652884,
+      "sha256": "1ab46f90c040201a542a9b07e29db2d00204d3b3d90f71ecae1f7d5e28222d9b"
+    },
+    {
+      "path": "data/raw/quants_AD/SRR12850851_quant/quant.sf",
+      "bytes": 11662578,
+      "sha256": "6c4e829af69c21a9c143afd50dc40b0858ec4af0614379980bd56b6d1f15da25"
+    },
+    {
+      "path": "data/raw/quants_AD/SRR12850852_quant/quant.sf",
+      "bytes": 11653653,
+      "sha256": "b9e9d0c84166a0751caadb73be07a487a677f77a159d0301deaf5d25caa33b95"
+    },
+    {
+      "path": "data/raw/quants_control/SRR12850842_quant/quant.sf",
+      "bytes": 11659699,
+      "sha256": "5236c57428b15bbe769c9ad495f4520e453f89cad8cea726ff2d97e26d31c14d"
+    },
+    {
+      "path": "data/raw/quants_control/SRR12850853_quant/quant.sf",
+      "bytes": 11643186,
+      "sha256": "0d9a52a6342c8086e28b2f37358360a17a71dfe788f2b27902d7c7d8cf3b60fb"
+    },
+    {
+      "path": "data/raw/quants_control/SRR12850854_quant/quant.sf",
+      "bytes": 11649769,
+      "sha256": "8377c99a98b4922ddf7cd0136d44d098c65902fac37927b359fa16302846f81f"
+    },
+    {
+      "path": "data/raw/tx2gene.tsv",
+      "bytes": 27105690,
+      "sha256": "f813c092b2b80eda3c64fcbd808c30048794fdc3a06b23b89657fdf42e8dee9e"
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 201,
+      "sha256": "d4f63bd3d788fbc3cb50c5f8cecd930acc0a8ac4faa90b67a115543b0612c19e"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "17b6305e41177ae673e79b11dfb9ddbe9726e4dbdef384904f7da8928b00baec"
+    },
+    {
+      "path": "models/input/Human-GEM.xml",
+      "bytes": 43115559,
+      "sha256": "cc5a4383c6116b0c91f4db089cc640f29aec7e840249b573b74d3792c9ca4a7a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5200,
+      "sha256": "4b77ac0c747520e9bd610e7482940378ba0e21043f6b88e04f73b32d8f112dcc"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 65,
+      "sha256": "ba2cd5a5df826899ed5f044efc0e88e7e67473cac89f31898863496985bf2854"
+    },
+    {
+      "path": "results/figures/01_model_active_reactions.png",
+      "bytes": 48978,
+      "sha256": "0991613cbc5575f5057248871d4aeda219fcaa85c3d59a400df992504add2657"
+    },
+    {
+      "path": "results/figures/02_activity_partition_donut.png",
+      "bytes": 79859,
+      "sha256": "261807e4baa01bf02e531c473cff1fbf8611d275267f79ab41740e6bd6fec02b"
+    },
+    {
+      "path": "results/figures/03_ad_only_subsystems.png",
+      "bytes": 110684,
+      "sha256": "f544d383934d9c809077f5fe2806708bb5e8c85dd5537fd7837d86ee9064ac1a"
+    },
+    {
+      "path": "results/figures/04_control_only_subsystems.png",
+      "bytes": 112405,
+      "sha256": "5172990ceeef8ed078f0adb77225af7228fd23d050fd283f39728fc52f67066e"
+    },
+    {
+      "path": "results/figures/05_reaction_score_scatter.png",
+      "bytes": 191944,
+      "sha256": "360ed12daef1224cd0a345576149641251bd2492ddb5e449219193747f1abcea"
+    },
+    {
+      "path": "results/models/AD_GIMME_GEM.xml",
+      "bytes": 29446058,
+      "sha256": "c8e8e814da2f5b3b1e313baab97d5236b4b0fdef17e1284e9eb527466c080ba9"
+    },
+    {
+      "path": "results/models/Control_GIMME_GEM.xml",
+      "bytes": 29595844,
+      "sha256": "9d18660ede774d712000e992e45f249903d6478cf2608cfdc624337ed0ffe091"
+    },
+    {
+      "path": "results/reports/ad_control_gimme_comparison.json",
+      "bytes": 551,
+      "sha256": "58043b2ea0b4cf21ddd6739e9b8055f4ee7a51e987a22580665c8d01485bab6c"
+    },
+    {
+      "path": "results/reports/ad_only_active_reactions.tsv",
+      "bytes": 16860,
+      "sha256": "087bc50021a6d330c38cd8584a1190bffc0f18d322964dc5a2c209ed392dcac0"
+    },
+    {
+      "path": "results/reports/control_only_active_reactions.tsv",
+      "bytes": 19092,
+      "sha256": "428c40aefede98c1ea437a527d2a55fde19792399c4d1ead800dc19ee096ee57"
+    },
+    {
+      "path": "results/reports/expression_summary.json",
+      "bytes": 505,
+      "sha256": "64f300b0fe5c41a87d17483d0aa1608fb4ad165dbf1b5d0a09df1694b585ba4e"
+    },
+    {
+      "path": "results/reports/gimme_summary.tsv",
+      "bytes": 651,
+      "sha256": "b543025515e521267fa365fe38e0415fe2b6329a03e6dae554401e99c9456da8"
+    },
+    {
+      "path": "results/reports/qc_report.json",
+      "bytes": 1184,
+      "sha256": "5f10d94e7b4f3180e9dd5569264aa4cefc5e1b6ed72b796626f5621b5b8308e3"
+    },
+    {
+      "path": "results/reports/quant_to_gene_tpm_qc.tsv",
+      "bytes": 320,
+      "sha256": "c22022d4d848697ec297f78af676111dced433c0935fb71485e40d6c613c8bcc"
+    },
+    {
+      "path": "results/reports/reaction_level_comparison_table.tsv",
+      "bytes": 808703,
+      "sha256": "4c28ddbb242cebe2b3ae7dff4222a4ff95f6ab8bd0d89bd6bac566c0306cd4f9"
+    },
+    {
+      "path": "results/reports/shared_active_reactions.tsv",
+      "bytes": 378226,
+      "sha256": "b78b793e5cea7effa1d808a7d46dbfbc3b57e97e9733debd89b4f2a76df43cb8"
+    },
+    {
+      "path": "results/reports/subsystem_comparison_table.tsv",
+      "bytes": 5779,
+      "sha256": "1aae58d388f4a76d0aa709b382ae04bcf1579a6f2badb0070acd51af29af17e5"
+    },
+    {
+      "path": "results/reports/subsystem_summary.tsv",
+      "bytes": 13190,
+      "sha256": "b58c6ce8c4b9a187e198af284e7fffbb91e8e177465fb1d2217b2abd06e35228"
+    },
+    {
+      "path": "results/reports/visual_summary.html",
+      "bytes": 1634,
+      "sha256": "690379a0907c62c9a8284215ad67983c3f0d751beb62039e2f31c2a1d31264c3"
+    },
+    {
+      "path": "results/tables/ad_control_gimme_activity_matrix.tsv",
+      "bytes": 181058,
+      "sha256": "cddb4ac304117d92cfdc923951fbfc87cc2696b77c7e34563f2aa115eecc50ce"
+    },
+    {
+      "path": "results/tables/ad_control_gimme_fluxes.tsv",
+      "bytes": 262160,
+      "sha256": "1d2bd61d5f1382539830050ee3ab7a811f2992b104becd3f64a0f79c8b1706fb"
+    },
+    {
+      "path": "results/tables/ad_control_reaction_scores_for_gimme.tsv",
+      "bytes": 752027,
+      "sha256": "355cac7ef023df8eaa1ae4692a0184647860687c335fca8bf8fa4437f8afcc65"
+    },
+    {
+      "path": "run_pipeline.py",
+      "bytes": 435,
+      "sha256": "2d7611610a602c8959f62d85c918ae8837d081940b95a3b3635b0c4250e46122"
+    },
+    {
+      "path": "scripts/01_prepare_expression.py",
+      "bytes": 3535,
+      "sha256": "e5d482ceda2f320736edad2f79f1b75d683bf8345604ace5f0d4dab95f9ce136"
+    },
+    {
+      "path": "scripts/02_run_gimme.py",
+      "bytes": 7970,
+      "sha256": "ac8df1a4862af1e884abda6c89822c3a5557f617c16a9e001844def8dd661692"
+    },
+    {
+      "path": "scripts/03_qc_compare.py",
+      "bytes": 4347,
+      "sha256": "7258da7e7da64437e3c59e36853a05342e4fdf99ee304a7bf9c902251b2f10bd"
+    },
+    {
+      "path": "scripts/04_subsystem_summary.py",
+      "bytes": 1795,
+      "sha256": "044fde6fdb3b30838cd387450693ab812c268dfbe914add466bd8ba94cc0a4a7"
+    },
+    {
+      "path": "scripts/05_make_figures.py",
+      "bytes": 8414,
+      "sha256": "09495f05388911aa55e683eae10739e615d425ed2b599bf7c462ed055bcd3197"
+    },
+    {
+      "path": "scripts/common.py",
+      "bytes": 419,
+      "sha256": "c70a1b823fa5d4309bd16a7773ccfd78eccdf14d5d4cda5ad39da311635b0c83"
+    }
+  ]
+}
