@@ -138,7 +138,7 @@ The QC checks confirmed:
 
 ## Interpretation Notes
 
-This is a small 3 AD / 3 control demonstration workflow. It is useful for showing that the end-to-end pipeline works, but biological interpretation should be cautious because the sample size is small.
+This is a small 3 AD / 3 control demonstration workflow based on public RNA-seq runs from [PRJNA670209](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA670209). It is useful for showing that the end-to-end pipeline works, but biological interpretation should be cautious because the sample size is small. The repository is for research support and does not provide clinical diagnosis, treatment decisions, or patient-specific interpretation.
 
 Initial subsystem-level differences include lipid and inflammation-related areas such as carnitine shuttle, fatty acid oxidation, bile acid biosynthesis, sphingolipid metabolism, eicosanoid metabolism, and prostaglandin-related reactions.
 
