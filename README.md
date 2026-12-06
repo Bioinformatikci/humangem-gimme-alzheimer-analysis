@@ -31,6 +31,10 @@ Raw workflow inputs included in this repository:
 
 FASTQ files are not included because this workflow starts from existing Salmon `quant.sf` outputs.
 
+## License and Third-Party Data
+
+The code in this repository is released under the MIT License (`LICENSE`). The bundled `models/input/Human-GEM.xml` is the Human-GEM model by SysBioChalmers, distributed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). The context-specific models in `results/models/` are derived from it. Please cite Robinson et al. (2020), "An atlas of human metabolism", *Science Signaling* 13(624): eaaz1482, when you use them. Source: <https://github.com/SysBioChalmers/Human-GEM>.
+
 ## Method
 
 1. Read Salmon transcript-level TPM values from `quant.sf`.
